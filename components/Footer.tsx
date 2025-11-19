@@ -1,0 +1,1 @@
+// Footer integrated into Contact component for visual consistency
